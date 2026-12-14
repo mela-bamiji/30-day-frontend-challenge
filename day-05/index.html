@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Class Timetable</title>
+</head>
+<body>
+    <!-- Create table -->
+    <table border="1">
+        <caption>My Weekly Class Timetable</caption>
+        <!-- Table heading -->
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Monday</th>
+                <th scope="col">Tuesday</th>
+                <th scope="col">Wednesday</th>
+                <th scope="col">Thursday</th>
+                <th scope="col">Friday</th>
+            </tr>
+        </thead>
+        <!-- Table body -->
+        <tbody>
+            <tr>
+                <th scope="row">09:00</th>
+                <td>HTML Basics</td>
+                <td>CSS Selectors</td>
+                <td>JavaScript</td>
+                <td>HTML Forms</td>
+                <td>Web Accessibility</td>
+            </tr>
+            <tr>
+                <th scope="row">10:00</th>
+                <td>Semantic HTML</td>
+                <td>JavaScript</td>
+                <td>CSS Selectors</td>
+                <td>Web Accessibility</td>
+                <td>HTML Basics</td>
+            </tr>
+
+            <!-- Break -->
+            <tr>
+                <th scope="row">11:00</th>
+                <td colspan="6" style="text-align: center;"><strong>30-Minute Break Time </strong></td>
+            </tr>
+
+            <!-- Insert double period -->
+            <tr>
+                <th scope="row">11:30</th>
+                <td rowspan="2">Web Lap (Double Period)</td>
+                <td>Responsive Design</td>
+                <td>APIs</td>
+                <td>Git & GitHub</td>
+                <td>Debugging</td>
+            </tr>
+
+            <tr>
+                <th scope="row">12:30</th>
+                <!-- Monday is covered by the rowspan="2" cell above --> 
+                <td>CSS Grid</td>
+                <td>Flexbox</td>
+                <td>Deployment</td>
+                <td>Coding Challenge</td>
+            </tr>
+        </tbody>
+
+        <!-- Footer -->
+        <tfoot>
+            <tr>
+                <td colspan="6" style="text-align: center;">CLASS: Front-End Web Development (Aurora Cohort)</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

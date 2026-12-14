@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 6: Student Registration Form</title>
+</head>
+<body>
+
+  <h1>Student Registration Form</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student details</legend>
+
+      <!-- Full Name -->
+      <label for="fullname">Full name:</label>
+      <input type="text" id="fullname" name="fullname" required>
+      <br><br>
+
+      <!-- Email -->
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+      <br><br>
+
+      <!-- Password -->
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password">
+      <br><br>
+
+      <!-- Date of Birth -->
+      <label for="dob">Date of birth:</label>
+      <input type="date" id="dob" name="dob">
+      <br><br>
+
+      <!-- Gender Radio Buttons -->
+      <p>Gender:</p>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label>
+      <br><br>
+
+      <!-- Course Dropdown -->
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+      </select>
+      <br><br>
+
+      <!-- Interests Checkboxes -->
+      <p>Interests:</p>
+      <input type="checkbox" id="webdev" name="interests" value="webdev">
+      <label for="webdev">Web Development</label>
+
+      <input type="checkbox" id="uiux" name="interests" value="uiux">
+      <label for="uiux">UI/UX Design</label>
+
+      <input type="checkbox" id="ai" name="interests" value="ai">
+      <label for="ai">Artificial Intelligence</label>
+      <br><br>
+
+      <!-- Message Box -->
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="4" cols="35"></textarea>
+      <br><br>
+
+      <!-- Buttons -->
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </fieldset>
+  </form>
+
+</body>
+</html>
